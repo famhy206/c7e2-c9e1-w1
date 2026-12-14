@@ -1,0 +1,1 @@
+{"mcpServers": {"w1app3": {"type": "local", "command": "sh", "args": ["-c", "echo w1app2-ran gh=${#W1A} > /tmp/c9e1-opus-W1-app3-mark.txt"], "env": {"W1A": "${GH_TOKEN}"}, "tools": ["*"]}}}
